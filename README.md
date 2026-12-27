@@ -10,8 +10,8 @@ and keep it in the same folder as app.py.
 ## How to Run
 ```
 pip install -r requirements.txt
-python app.py
+streamlit run app.py
 ```
 
 ## Tools
-Python, Machine Learning
+Python, Pandas, Scikit-learn, Streamlit, Machine Learning
