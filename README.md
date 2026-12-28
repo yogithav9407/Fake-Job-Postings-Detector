@@ -15,3 +15,7 @@ streamlit run app.py
 
 ## Tools
 Python, Pandas, Scikit-learn, Streamlit, Machine Learning
+## Screenshots
+<img src="fake.png" width="600">
+<br>
+<img src="Real.png" width="600">
