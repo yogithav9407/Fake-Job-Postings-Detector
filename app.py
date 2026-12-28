@@ -10,7 +10,7 @@ st.write("Paste a job description to check its prediction.")
 
 @st.cache_resource
 def train_model():
-    data = pd.read_csv("fake_job_postings.csv")
+    data = pd.read_csv("archive.zip")
 
     data["text"] = (
         data["title"].fillna("") + " " +
